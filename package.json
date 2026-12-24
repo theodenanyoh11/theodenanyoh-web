@@ -69,6 +69,7 @@
     "@types/node": "22.5.4",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "autoprefixer": "^10.6.2",
     "copyfiles": "^2.4.1",
     "eslint": "^9.39.5",
@@ -76,7 +77,7 @@
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
     "tailwindcss": "^3.4.19",
-    "typescript": "5.7.3"
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "engines": {
     "node": "^22.23.4 || >=24.22.1 <25.0.0",
