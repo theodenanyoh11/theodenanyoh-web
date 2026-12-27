@@ -18,6 +18,7 @@
     "seed:redesign": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/redesign.ts",
     "smoke": "node scripts/smoke.mjs",
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
+    "test:deps": "node --test scripts/lockfile-security.test.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -92,7 +93,8 @@
     "overrides": {
       "happy-dom@<21.0.4": "^21.0.4",
       "postcss-selector-parser@<6.1.5": "^6.1.5",
-      "yaml@>=2.0.0 <2.8.3": "^2.8.3"
+      "yaml@>=2.0.0 <2.8.3": "^2.8.3",
+      "cross-spawn@>=7.0.0 <7.1.2": "^7.1.2"
     }
   }
 }
