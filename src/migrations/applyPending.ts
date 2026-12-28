@@ -3,6 +3,7 @@ import { createLocalReq, type Payload } from 'payload'
 
 import * as payload393 from './20261117_090000_payload_3_93'
 import * as redesign from './20261117_143501_redesign'
+import * as removeFounderhubos from './20261228_172000_remove_founderhubos'
 
 // Migrations the site applies by itself when it starts in production.
 //
@@ -10,10 +11,12 @@ import * as redesign from './20261117_143501_redesign'
 // database was ever changed by a development push, and it would try to replay
 // the 2025 migrations if they were never recorded. Both are possible here.
 //
-// Only migrations that are additive and safe to run twice belong in this list.
+// Only migrations that are safe to run twice, and that the previous version of the
+// site can live with, belong in this list.
 const automatic = [
   { name: '20261117_090000_payload_3_93', up: payload393.up },
   { name: '20261117_143501_redesign', up: redesign.up },
+  { name: '20261228_172000_remove_founderhubos', up: removeFounderhubos.up },
 ]
 
 // Any fixed number works. It only has to be the same in every instance.

@@ -19,7 +19,6 @@ export const media = {
   franklinLogo: ['logos/franklin.svg', 'Franklin'],
   packerboxLogo: ['logos/packerbox.svg', 'PackerBox'],
   afrojobsLogo: ['logos/afrojobs.png', 'AfroJobs'],
-  founderhubosLogo: ['logos/founderhubos.svg', 'FounderHubOS'],
   helpcenterLogo: ['logos/helpcenter-design.svg', 'helpcenter.design'],
   // Captured from a demo account on 17 November 2026.
   cleanlyTile: [
@@ -253,16 +252,6 @@ export const projects: SeedProject[] = [
     platforms: ['web'],
   },
   {
-    slug: 'founderhubos',
-    name: 'FounderHubOS',
-    summary: 'The portfolio command center for founders.',
-    stage: 'live',
-    tint: 'cobalt-soft',
-    logo: 'founderhubosLogo',
-    url: 'https://founderhubos.com',
-    platforms: ['web'],
-  },
-  {
     slug: 'beacon',
     name: 'Beacon',
     summary: 'Account health, churn risk and renewals for customer success teams.',
@@ -395,7 +384,6 @@ export const logoStrip: { name: string; logo: MediaKey; showName?: boolean }[] =
   { name: 'Franklin', logo: 'franklinLogo' },
   { name: 'PackerBox', logo: 'packerboxLogo' },
   { name: 'AfroJobs', logo: 'afrojobsLogo', showName: true },
-  { name: 'FounderHubOS', logo: 'founderhubosLogo' },
   { name: 'helpcenter.design', logo: 'helpcenterLogo' },
 ]
 
