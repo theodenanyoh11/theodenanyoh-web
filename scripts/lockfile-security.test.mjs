@@ -32,3 +32,14 @@ test('cross-spawn resolves only to >=7.1.2 <8.0.0', () => {
     )
   }
 })
+
+// GHSA-hrxw-jjj6-2g2j (CVE-2026-144292): SAFE_FOR_TEMPLATES bypass via nested <form>, fixed in 3.5.0.
+// Pulled in by posthog-js and @posthog/browser-common, which accept ^3.4.13. Stay on 3.x.
+test('dompurify resolves only to >=3.5.0 <4.0.0', () => {
+  const versions = resolvedVersions('dompurify')
+  assert.ok(versions.length > 0, 'expected dompurify in pnpm-lock.yaml')
+  for (const v of versions) {
+    assert.ok(compare(v, '3.5.0') >= 0, `dompurify@${v} is vulnerable; need >=3.5.0`)
+    assert.ok(compare(v, '4.0.0') < 0, `dompurify@${v} is 4.x, outside what posthog-js accepts`)
+  }
+})
